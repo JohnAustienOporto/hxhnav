@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.StackPane?>
+
+<VBox alignment="TOP_CENTER" spacing="20"
+      xmlns:fx="http://javafx.com/fxml">
+
+    <padding>
+        <Insets top="20" bottom="20" left="20" right="20"/>
+    </padding>
+
+    <!-- Title -->
+    <Label text="Enhancer"
+           style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+
+    <!-- Real Image -->
+    <StackPane style="-fx-background-radius: 12;">
+        <ImageView fitWidth="260" fitHeight="150" preserveRatio="true">
+            <image>
+                <Image url="@images/enhancer.jpg"/>
+            </image>
+        </ImageView>
+    </StackPane>
+
+    <!-- Description -->
+    <Label text="Enhancers excel at strengthening themselves and enhancing their natural abilities, making them powerful and balanced fighters."
+           style="-fx-font-size: 16px; -fx-wrap-text: true; -fx-text-alignment: center;"/>
+
+    <!-- Users -->
+    <Label text="Known Enhancers"
+           style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <VBox alignment="TOP_LEFT" spacing="8">
+        <Label text="• Gon Freecss" style="-fx-font-size: 18px;"/>
+        <Label text="• Uvogin" style="-fx-font-size: 18px;"/>
+        <Label text="• Knuckle Bine" style="-fx-font-size: 18px;"/>
+        <Label text="• Palm Siberia" style="-fx-font-size: 18px;"/>
+    </VBox>
+
+</VBox>

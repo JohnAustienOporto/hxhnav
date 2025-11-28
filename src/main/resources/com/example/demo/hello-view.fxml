@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+
+<VBox alignment="TOP_CENTER" spacing="25"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.demo.HelloController">
+
+    <padding>
+        <Insets top="20" bottom="20" left="20" right="20"/>
+    </padding>
+
+    <!-- Title -->
+    <Label text="Hunter × Hunter"
+           style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+
+    <!-- Banner Image -->
+    <StackPane style="-fx-pref-width: 400; -fx-pref-height: 150; -fx-background-radius: 12;">
+        <ImageView fitWidth="500" fitHeight="200" preserveRatio="true">
+            <image>
+                <Image url="@images/banner.png"/>
+            </image>
+        </ImageView>
+    </StackPane>
+
+    <!-- LEFT-aligned Nen Types -->
+    <HBox alignment="CENTER_LEFT" style="-fx-pref-width: 600;">
+        <Label text="Nen Types"
+               style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    </HBox>
+
+    <!-- Cards -->
+    <GridPane hgap="20" vgap="20">
+
+        <!-- Enhancer -->
+        <StackPane fx:id="cardEnhancer"
+                   GridPane.rowIndex="0" GridPane.columnIndex="0"
+                   style="-fx-background-color: #AAC6FF; -fx-padding: 20; -fx-background-radius: 15;">
+            <VBox alignment="CENTER" spacing="10">
+
+                <StackPane style="-fx-pref-width: 130; -fx-pref-height: 90;">
+                    <ImageView fitWidth="130" fitHeight="90" preserveRatio="true">
+                        <image>
+                            <Image url="@images/enhancer1.png"/>
+                        </image>
+                    </ImageView>
+                </StackPane>
+
+                <Label text="Enhancer" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </VBox>
+        </StackPane>
+
+        <!-- Emitter -->
+        <StackPane fx:id="cardEmitter"
+                   GridPane.rowIndex="0" GridPane.columnIndex="1"
+                   style="-fx-background-color: #FFD59E; -fx-padding: 20; -fx-background-radius: 15;">
+            <VBox alignment="CENTER" spacing="10">
+
+                <StackPane style="-fx-pref-width: 130; -fx-pref-height: 90;">
+                    <ImageView fitWidth="130" fitHeight="90" preserveRatio="true">
+                        <image>
+                            <Image url="@images/emitter.png"/>
+                        </image>
+                    </ImageView>
+                </StackPane>
+
+                <Label text="Emitter" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </VBox>
+        </StackPane>
+
+        <!-- Manipulator -->
+        <StackPane fx:id="cardManipulator"
+                   GridPane.rowIndex="0" GridPane.columnIndex="2"
+                   style="-fx-background-color: #FFC4C4; -fx-padding: 20; -fx-background-radius: 15;">
+            <VBox alignment="CENTER" spacing="10">
+
+                <StackPane style="-fx-pref-width: 130; -fx-pref-height: 90;">
+                    <ImageView fitWidth="130" fitHeight="90" preserveRatio="true">
+                        <image>
+                            <Image url="@images/manipulator.png"/>
+                        </image>
+                    </ImageView>
+                </StackPane>
+
+                <Label text="Manipulator" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </VBox>
+        </StackPane>
+
+        <!-- Conjurer -->
+        <StackPane fx:id="cardConjurer"
+                   GridPane.rowIndex="1" GridPane.columnIndex="0"
+                   style="-fx-background-color: #C7F5C9; -fx-padding: 20; -fx-background-radius: 15;">
+            <VBox alignment="CENTER" spacing="10">
+
+                <StackPane style="-fx-pref-width: 130; -fx-pref-height: 90;">
+                    <ImageView fitWidth="130" fitHeight="90" preserveRatio="true">
+                        <image>
+                            <Image url="@images/conjurer.png"/>
+                        </image>
+                    </ImageView>
+                </StackPane>
+
+                <Label text="Conjurer" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </VBox>
+        </StackPane>
+
+        <!-- Transmuter -->
+        <StackPane fx:id="cardTransmuter"
+                   GridPane.rowIndex="1" GridPane.columnIndex="1"
+                   style="-fx-background-color: #E5C8FF; -fx-padding: 20; -fx-background-radius: 15;">
+            <VBox alignment="CENTER" spacing="10">
+
+                <StackPane style="-fx-pref-width: 130; -fx-pref-height: 90;">
+                    <ImageView fitWidth="130" fitHeight="90" preserveRatio="true">
+                        <image>
+                            <Image url="@images/transmuter.png"/>
+                        </image>
+                    </ImageView>
+                </StackPane>
+
+                <Label text="Transmuter" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </VBox>
+        </StackPane>
+
+        <!-- Specialist -->
+        <StackPane fx:id="cardSpecialist"
+                   GridPane.rowIndex="1" GridPane.columnIndex="2"
+                   style="-fx-background-color: #A2E2D2; -fx-padding: 20; -fx-background-radius: 15;">
+            <VBox alignment="CENTER" spacing="10">
+
+                <StackPane style="-fx-pref-width: 130; -fx-pref-height: 90;">
+                    <ImageView fitWidth="130" fitHeight="90" preserveRatio="true">
+                        <image>
+                            <Image url="@images/specialist.png"/>
+                        </image>
+                    </ImageView>
+                </StackPane>
+
+                <Label text="Specialist" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            </VBox>
+        </StackPane>
+
+    </GridPane>
+</VBox>
